@@ -26,3 +26,5 @@ python -m pip install playwright==1.62.0
 python -m playwright install chromium
 python extensions/data-quality/browser_smoke.py
 ```
+
+![Actual synthetic data-quality interface with validation counts and issues](extensions/data-quality/screenshot.png)
